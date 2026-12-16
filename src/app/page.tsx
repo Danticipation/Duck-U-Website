@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import HowItWorks from "@/components/HowItWorks";
 import Culture from "@/components/Culture";
 import Scoring from "@/components/Scoring";
+import LiveLeaderboard from "@/components/LiveLeaderboard";
 import Privacy from "@/components/Privacy";
 import MerchForum from "@/components/MerchForum";
 import Faq from "@/components/Faq";
@@ -19,6 +20,7 @@ export default function HomePage() {
         <HowItWorks />
         <Culture />
         <Scoring />
+        <LiveLeaderboard />
         <Privacy />
         <MerchForum />
         <Faq />
@@ -26,4 +28,3 @@ export default function HomePage() {
     </>
   );
 }
-
